@@ -1,4 +1,4 @@
-# fall_detection
+# Fall Detection
 An end-to-end indoor fall detection system built using YOLOv8, trained on a Roboflow dataset and deployed on a Jetson Nano for real-time monitoring.
 
 This project focuses on building an indoor fall detection system using computer vision and deep learning. The goal is to detect fall events from indoor camera feeds without using any wearable devices. The system is designed to work in real time and be deployable on edge devices such as the NVIDIA Jetson Nano.
